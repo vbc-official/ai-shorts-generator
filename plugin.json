@@ -1,0 +1,18 @@
+{
+  "name": "ai-shorts-generator",
+  "displayName": "AI Shorts Generator - Extract and script high-retention 15-60s YouTube Shorts, Reels, and TikTok clips | Chuyển thể và viết kịch bản video ngắn 15-60 giây giữ chân người xem tối đa",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-shorts-generator",
+  "homepage": "https://github.com/vbc-official/ai-shorts-generator",
+  "description": "Extract and script high-retention 15-60s YouTube Shorts, Reels, and TikTok clips. Chuyển thể và viết kịch bản video ngắn 15-60 giây giữ chân người xem tối đa. Target: Video Creators, Brands / Nhà sáng tạo video ngắn, Thương hiệu.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "When repurposing a podcast, webinar, YouTube video, or article into punchy 15-60s vertical clips",
+    "When scripting an original short-form video that needs a strong 3-second hook and high watch-time retention",
+    "When optimizing pacing, pattern interrupts, dynamic captions, and loopable endings for Shorts, Reels, or TikTok"
+  ]
+}
