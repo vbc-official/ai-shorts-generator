@@ -1,15 +1,7 @@
 ---
 name: ai-shorts-generator
-description: "Extract and script high-retention 15-60s YouTube Shorts, Reels, and TikTok clips. Chuyển thể và viết kịch bản video ngắn 15-60 giây giữ chân người xem tối đa."
-metadata:
-  title: "AI Shorts Generator"
-  group: "Global Bilingual"
-  target_users: "Video Creators, Brands / Nhà sáng tạo video ngắn, Thương hiệu"
-  menu_categories:
-    - "Trending"
-    - "Video & Audio"
-    - "Marketing"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Shorts Generator: Extract and script high-retention 15-60s YouTube Shorts, Reels, and TikTok clips. Chuyển thể và viết kịch bản video ngắn 15-60 giây giữ chân người xem tối đa.
 ---
 
 # AI Shorts Generator

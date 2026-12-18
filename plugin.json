@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-shorts-generator",
-  "homepage": "https://github.com/vbc-official/ai-shorts-generator",
+  "homepage": "https://github.com/vbc-official",
   "description": "Extract and script high-retention 15-60s YouTube Shorts, Reels, and TikTok clips. Chuyển thể và viết kịch bản video ngắn 15-60 giây giữ chân người xem tối đa. Target: Video Creators, Brands / Nhà sáng tạo video ngắn, Thương hiệu.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
